@@ -31,6 +31,21 @@ export default function Home() {
               </p>
             </div>
           </div>
+
+          {/* 방송 시청 링크 */}
+          <a
+            href="/stream"
+            className="flex items-center gap-2 rounded-lg bg-red-600 px-3 py-2 text-sm font-medium text-white transition hover:bg-red-700"
+          >
+            <svg
+              className="h-4 w-4"
+              fill="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path d="M8 5v14l11-7z" />
+            </svg>
+            방송 시청
+          </a>
         </div>
       </header>
 
